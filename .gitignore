@@ -1,0 +1,10 @@
+cache/
+data/
+logs/
+saves-backup/
+*.log
+launcher_prefs.bat
+
+# Built/binary files are not tracked in this repo
+*.exe
+*.dll

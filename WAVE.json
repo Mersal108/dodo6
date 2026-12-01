@@ -1,0 +1,9 @@
+{
+  "wave": 16,
+  "channel": "main",
+  "commit": "0bc4c99",
+  "date": "2026-11-30",
+  "runtime_exe": "RAZDA4A_XEN.exe",
+  "launcher_exe": "RAZDA4A XEN Launcher.exe",
+  "notes": "Wave 16 (stable ~20 fps on 16 GB RAM / NVIDIA): freeing thread hands GPU object destruction to 2 destroy threads + size-bucketed shared-copy pool with oldest-first eviction + periodic sweep of per-view byte copies; ends the random 11-vs-20 fps runs and cuts pinned shared GPU memory from 5-6 GB to ~1.2 GB. New in-process sampling profiler and per-frame wait/refusal counters."
+}
